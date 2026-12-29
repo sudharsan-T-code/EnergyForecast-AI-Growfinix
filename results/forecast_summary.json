@@ -1,0 +1,24 @@
+{
+    "model": "SARIMAX",
+    "sarimax_order": [
+        1,
+        1,
+        1
+    ],
+    "seasonal_order": [
+        1,
+        0,
+        1,
+        7
+    ],
+    "historical_data_start": "2021-12-28",
+    "historical_data_end": "2026-12-27",
+    "forecast_period": "2027-01-01 to 2027-01-31",
+    "forecast_days": 31,
+    "average_daily_demand_forecast_mw": 246229.11,
+    "highest_daily_demand_forecast_mw": 249473.89,
+    "highest_demand_forecast_date": "2027-01-15",
+    "lowest_daily_demand_forecast_mw": 239786.08,
+    "average_lower_95_mw": 172215.51,
+    "average_upper_95_mw": 320242.72
+}
